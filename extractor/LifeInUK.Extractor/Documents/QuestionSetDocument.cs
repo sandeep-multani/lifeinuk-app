@@ -12,5 +12,6 @@ namespace LifeInUK.Extractor.Documents
         public string Source { get; set; }
         public List<int> Questions { get; set; }
         public int TimeLimitInSeconds { get; set; }
+        public decimal Position { get; set; }
     }
 }
